@@ -21,7 +21,7 @@
     "@ownclouders/tsconfig": "0.0.7",
     "@ownclouders/web-client": "^13.0.0",
     "@ownclouders/web-pkg": "^13.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vue/test-utils": "^2.6.0",
     "eslint": "9.39.4",
     "happy-dom": "^21.0.4",
@@ -31,8 +31,8 @@
     "vite": "7.2.2",
     "vitest": "5.1.2",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1",
-    "vue-tsc": "3.4.0",
+    "vue-router": "^5.7.1",
+    "vue-tsc": "3.4.1",
     "vue3-gettext": "^4.0.1"
   },
   "pnpm": {
